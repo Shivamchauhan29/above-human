@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/pdf/:file",
+      "destination": "https://above-human-notes-8dc2.vercel.app/pdf/:file",
+      "permanent": false
+    },
+    {
+      "source": "/thumbs/:doc/:file",
+      "destination": "https://above-human-notes-8dc2.vercel.app/thumbs/:doc/:file",
+      "permanent": false
+    }
+  ]
+}
