@@ -2,7 +2,7 @@ import {notes,roles} from './catalog.js'
 import {icon as I} from './icons.js'
 import {read} from './reader.js'
 // The scanned notes stay in the public Vercel build, outside this repository.
-const source=n=>'https://above-human-roan.vercel.app/pdf/'+n.id+'.pdf'
+const source=n=>'https://above-human-notes-8dc2.vercel.app/pdf/'+n.id+'.pdf'
 const $=s=>document.querySelector(s),all=Object.values(notes)
 const st=JSON.parse(localStorage.getItem('above-v1')||'null')||{role:0,done:{},saved:{},page:{},dark:false}
 const save=()=>localStorage.setItem('above-v1',JSON.stringify(st))
